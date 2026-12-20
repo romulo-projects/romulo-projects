@@ -12,9 +12,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <img src="https://img.shields.io/badge/CKA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA"/>
+  <img src="https://drive.google.com/file/d/1KfvKLsmFDh7uvUbI7EeYb4sIvwtoDKOJ/view?usp=sharing" alt="CKA"/>
 
-  <img src="https://img.shields.io/badge/Red_Hat_Certified-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat Certified"/>
+  <img src="https://drive.google.com/file/d/1KfvKLsmFDh7uvUbI7EeYb4sIvwtoDKOJ/view?usp=sharing" alt="Red Hat Certified"/>
 
 </div>
 
