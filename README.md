@@ -35,15 +35,6 @@
   Petrobras, INPI and Siqueira Castro Advogados</strong>.
 </p>
 
-<h2>🏆 Certifications</h2>
-
-<ul>
-  <li><strong>CKA</strong> — Certified Kubernetes Administrator</li>
-  <li><strong>EX180</strong> — Red Hat Certified Technologist in OpenShift</li>
-  <li><strong>OCI</strong> — Oracle Cloud Infrastructure Architect Associate</li>
-  <li><strong>Dynatrace</strong> — Dynatrace Essential</li>
-</ul>
-
 <h2>🛠️ Tech Stack</h2>
 
 <table>
